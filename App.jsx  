@@ -1,0 +1,4 @@
+function App() {
+  return <h1>моя освіта - це ключ до моїх можливостей</h1>;
+}
+export default App;
